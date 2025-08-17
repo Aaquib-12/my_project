@@ -1,0 +1,15 @@
+package methodoverriding;
+
+public class MethodOverridingDemo2 {
+
+	public static void main(String[] args) {
+		
+		P obj= new P();
+		obj.m1();
+		obj.x;
+		
+		
+
+	}
+
+}

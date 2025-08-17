@@ -1,0 +1,13 @@
+package methodoverriding;
+
+public class MethodOverridingDemo1 {
+
+	public static void main(String[] args) {
+		
+		
+		
+		
+
+	}
+
+}

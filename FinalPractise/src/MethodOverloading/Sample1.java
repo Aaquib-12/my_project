@@ -1,0 +1,33 @@
+package MethodOverloading;
+
+public class Sample1 {
+	
+	
+	public void abc(Parent p)
+	{
+		p.m1();
+	}
+
+	public void abc(Child c)
+	{
+		c.m2();
+	}
+	
+	public static void main(String[] args) {
+		
+		Parent p=new Parent();
+		Child c=new Child();
+		
+		Sample1 s= new Sample1();
+		s.abc(p);
+		s.abc(c);
+		
+		Parent pc= new Child();
+		s.abc(pc);
+	
+		
+		
+	}
+	
+	
+}

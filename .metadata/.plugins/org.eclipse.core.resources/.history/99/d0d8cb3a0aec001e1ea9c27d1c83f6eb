@@ -1,0 +1,14 @@
+package methodoverriding;
+
+public class Demo {
+
+	public static void main(String[] args) {
+		
+		
+		Sample obj = new Sample();
+		obj.greet("Golu");
+		
+
+	}
+
+}
